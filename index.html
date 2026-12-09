@@ -1,291 +1,206 @@
 <!DOCTYPE html>
-<html lang="id" class="dark">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agus Dwijayanto | Web Developer & Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        zinc: {
-                            950: '#09090b',
-                            900: '#121214',
-                            850: '#18181b',
-                            800: '#27272a',
-                            700: '#3f3f46',
-                            400: '#a1a1aa',
-                            100: '#f4f4f5'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'Fira Code', 'monospace']
-                    }
-                }
-            }
-        }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agus Dwijayanto — Portofolio</title>
+<meta name="description" content="Portofolio Agus Dwijayanto, mahasiswa Sistem Informasi Universitas Pamulang. Membangun website dan aplikasi web fungsional yang dipakai beneran.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-zinc-800 selection:text-white">
-    
-    <!-- Navbar -->
-    <header class="fixed top-0 left-0 right-0 z-50 border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-xl">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="flex items-center gap-3">
-                <div class="w-7 h-7 rounded-lg bg-white text-zinc-950 font-bold flex items-center justify-center text-xs">AD</div>
-                <span class="font-semibold text-sm tracking-tight text-white">Agus Dwijayanto</span>
-            </div>
-            <nav class="hidden md:flex items-center space-x-8 text-sm text-zinc-400 font-medium">
-                <a href="#projects" class="hover:text-white transition">Projects</a>
-                <a href="#other-projects" class="hover:text-white transition">Other Works</a>
-                <a href="#stack" class="hover:text-white transition">Tech Stack</a>
-                <a href="#about" class="hover:text-white transition">About</a>
-            </nav>
-            <div class="flex items-center gap-3">
-                <a href="https://github.com/agusdwijayanto" target="_blank" class="px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300 font-medium text-xs hover:bg-zinc-800 hover:text-white transition flex items-center gap-2">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
-        </div>
-    </header>
+<body>
 
-    <main class="max-w-6xl mx-auto px-6 pt-36 pb-24">
-        
-        <!-- Hero Section -->
-        <section class="py-20 border-b border-zinc-800/80 text-center md:text-left grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-8">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-zinc-800 bg-zinc-900/60 text-xs text-zinc-400 mb-6">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    Mahasiswa Sistem Informasi | Web Developer
-                </div>
-                <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white mb-6 leading-[1.1]">
-                    Membangun website dan aplikasi web fungsional yang dipakai beneran.
-                </h1>
-                <p class="text-lg text-zinc-400 max-w-2xl leading-relaxed mb-8">
-                    Mahasiswa Sistem Informasi di Universitas Pamulang dengan latar belakang SMK Teknik Komputer dan Jaringan (TKJ). Fokus pada pengembangan web berkualitas dan teruji.
-                </p>
-                <div class="flex flex-wrap items-center justify-center md:justify-start gap-4">
-                    <a href="#projects" class="px-6 py-3 rounded-lg bg-white text-zinc-950 font-medium text-sm hover:bg-zinc-200 transition flex items-center gap-2">
-                        Explore Projects <i class="fas fa-arrow-right text-xs"></i>
-                    </a>
-                    <a href="https://github.com/agusdwijayanto" target="_blank" class="px-6 py-3 rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 font-medium text-sm hover:bg-zinc-800 hover:text-white transition">
-                        <i class="fab fa-github mr-2"></i> View GitHub
-                    </a>
-                </div>
-            </div>
-            <div class="md:col-span-4 hidden md:block">
-                <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 backdrop-blur-md relative overflow-hidden">
-                    <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-zinc-800/30 rounded-full blur-2xl"></div>
-                    <div class="font-mono text-xs text-zinc-500 mb-4">// profile.json</div>
-                    <pre class="font-mono text-xs text-zinc-300 overflow-x-auto leading-relaxed">{
-  "name": "Agus Dwijayanto",
-  "role": "Web Developer",
-  "education": "S1 Sistem Informasi",
-  "background": "SMK TKJ"
-}</pre>
-                </div>
-            </div>
-        </section>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#">Agus Dwijayanto<span>.</span></a>
+    <nav>
+      <a href="#proyek">Proyek</a>
+      <a href="#lainnya">Lainnya</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#fokus">Fokus</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
 
-        <!-- Proyek Unggulan -->
-        <section id="projects" class="py-24 border-b border-zinc-800/80">
-            <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-12 gap-4">
-                <div>
-                    <h2 class="text-2xl font-bold tracking-tight text-white mb-1">Proyek Unggulan</h2>
-                    <p class="text-zinc-400 text-sm">Karya utama yang dikembangkan secara mandiri dan teruji.</p>
-                </div>
-                <span class="text-xs font-mono px-3 py-1 rounded-full border border-zinc-800 bg-zinc-900 text-zinc-400">Featured Works</span>
-            </div>
+<main class="wrap">
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Password Generator -->
-                <div class="group p-8 rounded-2xl border border-zinc-800 bg-zinc-900/40 hover:border-zinc-700 transition flex flex-col justify-between relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-indigo-500/5 rounded-full blur-3xl group-hover:bg-indigo-500/10 transition"></div>
-                    <div>
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-zinc-800 border border-zinc-700 flex items-center justify-center text-white text-lg">
-                                <i class="fas fa-key"></i>
-                            </div>
-                            <span class="text-xs font-mono px-3 py-1 rounded-full border border-zinc-800 bg-zinc-900 text-zinc-300">React + Vite + Tailwind</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-3">Password Generator</h3>
-                        <p class="text-sm text-zinc-400 leading-relaxed mb-6">
-                            Pembuat kata sandi, frasa sandi, dan nama pengguna email plus. Dibangun dengan pendekatan mobile-first, 100% di browser tanpa server.
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-6 pt-6 border-t border-zinc-800/80 text-sm font-medium">
-                        <a href="https://github.com/agusdwijayanto/password-generator" target="_blank" class="text-zinc-300 hover:text-white flex items-center gap-2 transition">
-                            <i class="fab fa-github"></i> Repository
-                        </a>
-                        <a href="https://agusdwijayanto.github.io/password-generator/" target="_blank" class="text-white hover:text-zinc-300 flex items-center gap-2 transition ml-auto">
-                            Live Demo <i class="fas fa-external-link-alt text-xs"></i>
-                        </a>
-                    </div>
-                </div>
+  <div class="hero">
+    <div class="label">Mahasiswa Sistem Informasi · Web Developer</div>
+    <h1>Membangun website dan aplikasi web fungsional yang <em>dipakai beneran.</em></h1>
+    <p>Mahasiswa Sistem Informasi di Universitas Pamulang dengan latar belakang SMK Teknik Komputer dan Jaringan (TKJ). Fokus pada pengembangan web berkualitas dan teruji.</p>
+    <div class="hero-links">
+      <a class="btn btn-solid" href="#proyek">Lihat Proyek</a>
+      <a class="btn btn-line" href="https://github.com/agusdwijayanto" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
 
-                <!-- MyCoffee -->
-                <div class="group p-8 rounded-2xl border border-zinc-800 bg-zinc-900/40 hover:border-zinc-700 transition flex flex-col justify-between relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-3xl group-hover:bg-amber-500/10 transition"></div>
-                    <div>
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-zinc-800 border border-zinc-700 flex items-center justify-center text-white text-lg">
-                                <i class="fas fa-coffee"></i>
-                            </div>
-                            <span class="text-xs font-mono px-3 py-1 rounded-full border border-zinc-800 bg-zinc-900 text-zinc-300">Laravel · MySQL · Testing</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-3">MyCoffee</h3>
-                        <p class="text-sm text-zinc-400 leading-relaxed mb-6">
-                            Website company profile kedai kopi + menu live + POS kasir berbasis Laravel. Dilengkapi login admin & kasir, manajemen pesanan per item, laporan penjualan, manual book, serta lolos 52 tes otomatis.
-                        </p>
-                    </div>
-                    <div class="flex items-center gap-6 pt-6 border-t border-zinc-800/80 text-sm font-medium">
-                        <a href="https://github.com/agusdwijayanto/mycoffee" target="_blank" class="text-zinc-300 hover:text-white flex items-center gap-2 transition">
-                            <i class="fab fa-github"></i> Repository
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <section id="proyek">
+    <div class="sec-head">
+      <div class="label">01 Proyek Unggulan</div>
+      <h2>Dua proyek utama, dibangun dan diuji beneran.</h2>
+    </div>
 
-        <!-- Proyek Lainnya -->
-        <section id="other-projects" class="py-24 border-b border-zinc-800/80">
-            <div class="mb-12">
-                <h2 class="text-2xl font-bold tracking-tight text-white mb-1">Proyek Lainnya</h2>
-                <p class="text-zinc-400 text-sm">Eksplorasi aplikasi mobile, praktikum pemrograman, dan analisis data.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- agus_apps -->
-                <a href="https://github.com/agusdwijayanto/agus_apps" target="_blank" class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:border-zinc-700 transition block group">
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="font-mono text-xs text-zinc-400">Flutter / Mobile</span>
-                        <i class="fas fa-arrow-right text-xs text-zinc-500 group-hover:text-white transition"></i>
-                    </div>
-                    <h3 class="font-bold text-white text-lg mb-2 group-hover:text-zinc-200 transition">agus_apps</h3>
-                    <p class="text-sm text-zinc-400">Aplikasi Flutter multi-fitur untuk tugas UTS Mobile Programming.</p>
-                </a>
+    <div class="row">
+      <div class="num">01</div>
+      <div>
+        <h3><a href="https://agusdwijayanto.github.io/password-generator/" target="_blank" rel="noopener">Password Generator</a></h3>
+        <p class="desc">Pembuat kata sandi, frasa sandi, dan nama pengguna email plus. Dibangun dengan pendekatan mobile-first, 100% di browser tanpa server.</p>
+        <div class="meta">React · Vite · Tailwind CSS</div>
+      </div>
+      <div class="row-links">
+        <a href="https://agusdwijayanto.github.io/password-generator/" target="_blank" rel="noopener">Live Demo</a>
+        <a href="https://github.com/agusdwijayanto/password-generator" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
 
-                <!-- Praktikum Mobile Programming -->
-                <a href="https://github.com/agusdwijayanto/platikum_mp" target="_blank" class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:border-zinc-700 transition block group">
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="font-mono text-xs text-zinc-400">Flutter & Supabase</span>
-                        <i class="fas fa-arrow-right text-xs text-zinc-500 group-hover:text-white transition"></i>
-                    </div>
-                    <h3 class="font-bold text-white text-lg mb-2 group-hover:text-zinc-200 transition">Praktikum Mobile Programming</h3>
-                    <p class="text-sm text-zinc-400">Aplikasi Flutter dengan autentikasi login dan database Supabase (data terpisah per akun).</p>
-                </a>
+    <div class="row">
+      <div class="num">02</div>
+      <div>
+        <h3><a href="https://github.com/agusdwijayanto/mycoffee" target="_blank" rel="noopener">MyCoffee</a></h3>
+        <p class="desc">Website company profile kedai kopi, menu live, dan POS kasir berbasis Laravel. Dilengkapi login admin dan kasir, manajemen pesanan per item, laporan penjualan, manual book, serta lolos 52 tes otomatis.</p>
+        <div class="meta">Laravel · MySQL · 52 Tes Otomatis</div>
+      </div>
+      <div class="row-links">
+        <a href="https://github.com/agusdwijayanto/mycoffee" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
+  </section>
 
-                <!-- Sales Transaction Data Analysis -->
-                <a href="https://github.com/agusdwijayanto/sales-transaction-data-analysis" target="_blank" class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:border-zinc-700 transition block group">
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="font-mono text-xs text-zinc-400">Data Analysis</span>
-                        <i class="fas fa-arrow-right text-xs text-zinc-500 group-hover:text-white transition"></i>
-                    </div>
-                    <h3 class="font-bold text-white text-lg mb-2 group-hover:text-zinc-200 transition">Sales Transaction Data Analysis</h3>
-                    <p class="text-sm text-zinc-400">Analisis data transaksi penjualan untuk menggali wawasan bisnis.</p>
-                </a>
+  <section id="lainnya">
+    <div class="sec-head">
+      <div class="label">02 Proyek Lainnya</div>
+      <h2>Eksplorasi mobile dan data.</h2>
+      <p>Aplikasi mobile, praktikum pemrograman, dan analisis data.</p>
+    </div>
 
-                <!-- Data Preprocessing Practice -->
-                <a href="https://github.com/agusdwijayanto/data-preprocessing-practice" target="_blank" class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:border-zinc-700 transition block group">
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="font-mono text-xs text-zinc-400">Python Data</span>
-                        <i class="fas fa-arrow-right text-xs text-zinc-500 group-hover:text-white transition"></i>
-                    </div>
-                    <h3 class="font-bold text-white text-lg mb-2 group-hover:text-zinc-200 transition">Data Preprocessing Practice</h3>
-                    <p class="text-sm text-zinc-400">Latihan pengolahan dan pembersihan data menggunakan Python.</p>
-                </a>
-            </div>
-        </section>
+    <div class="row">
+      <div class="num">03</div>
+      <div>
+        <h3><a href="https://github.com/agusdwijayanto/agus_apps" target="_blank" rel="noopener">agus_apps</a></h3>
+        <p class="desc">Aplikasi Flutter multi-fitur untuk tugas UTS Mobile Programming.</p>
+        <div class="meta">Flutter · Mobile</div>
+      </div>
+      <div class="row-links">
+        <a href="https://github.com/agusdwijayanto/agus_apps" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
 
-        <!-- Tech Stack & Keahlian -->
-        <section id="stack" class="py-24 border-b border-zinc-800/80">
-            <div class="mb-12">
-                <h2 class="text-2xl font-bold tracking-tight text-white mb-1">Tech Stack & Keahlian</h2>
-                <p class="text-zinc-400 text-sm">Teknologi dan perangkat yang dikuasai secara profesional.</p>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30">
-                    <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center text-white mb-4"><i class="fas fa-code"></i></div>
-                    <h3 class="font-semibold text-white mb-3">Web Development</h3>
-                    <ul class="space-y-2 text-sm text-zinc-400">
-                        <li>JavaScript (React, Vite)</li>
-                        <li>Tailwind CSS</li>
-                        <li>PHP (Laravel)</li>
-                        <li>MySQL, HTML/CSS</li>
-                    </ul>
-                </div>
-                <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30">
-                    <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center text-white mb-4"><i class="fas fa-mobile-alt"></i></div>
-                    <h3 class="font-semibold text-white mb-3">Mobile Development</h3>
-                    <ul class="space-y-2 text-sm text-zinc-400">
-                        <li>Flutter (Dart)</li>
-                        <li>Supabase Database</li>
-                    </ul>
-                </div>
-                <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30">
-                    <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center text-white mb-4"><i class="fas fa-network-wired"></i></div>
-                    <h3 class="font-semibold text-white mb-3">IT & Jaringan</h3>
-                    <ul class="space-y-2 text-sm text-zinc-400">
-                        <li>TCP/IP & Subnetting</li>
-                        <li>Cisco Packet Tracer</li>
-                        <li>Hardware & Troubleshooting</li>
-                    </ul>
-                </div>
-                <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30">
-                    <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center text-white mb-4"><i class="fas fa-chart-bar"></i></div>
-                    <h3 class="font-semibold text-white mb-3">Data & Analisis</h3>
-                    <ul class="space-y-2 text-sm text-zinc-400">
-                        <li>Python (Pandas, NumPy)</li>
-                        <li>SQL, Tableau</li>
-                        <li>Orange Data Mining</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+    <div class="row">
+      <div class="num">04</div>
+      <div>
+        <h3><a href="https://github.com/agusdwijayanto/platikum_mp" target="_blank" rel="noopener">Praktikum Mobile Programming</a></h3>
+        <p class="desc">Aplikasi Flutter dengan autentikasi login dan database Supabase, data terpisah per akun.</p>
+        <div class="meta">Flutter · Supabase</div>
+      </div>
+      <div class="row-links">
+        <a href="https://github.com/agusdwijayanto/platikum_mp" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
 
-        <!-- Fokus Saat Ini & About -->
-        <section id="about" class="py-24 border-b border-zinc-800/80 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-6">
-                <h2 class="text-2xl font-bold tracking-tight text-white mb-4">Fokus Saat Ini</h2>
-                <p class="text-zinc-400 text-sm leading-relaxed mb-6">
-                    Memperdalam web development secara terstruktur, dari HTML, CSS, JavaScript, hingga framework modern, lewat proyek nyata yang diuji dan diimplementasikan secara langsung.
-                </p>
-                <div class="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 px-3 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900">
-                    <i class="fas fa-terminal text-emerald-400"></i> Code is tested & functional.
-                </div>
-            </div>
-            <div class="md:col-span-6">
-                <div class="p-8 rounded-2xl border border-zinc-800 bg-zinc-900/40">
-                    <h3 class="font-bold text-white mb-4">Mari Terhubung</h3>
-                    <div class="space-y-3 text-sm">
-                        <a href="https://github.com/agusdwijayanto" target="_blank" class="flex items-center justify-between p-3 rounded-xl border border-zinc-800 bg-zinc-950 hover:bg-zinc-800/50 transition text-zinc-300 hover:text-white">
-                            <span class="flex items-center gap-3"><i class="fab fa-github text-lg"></i> GitHub Profile</span>
-                            <i class="fas fa-external-link-alt text-xs text-zinc-500"></i>
-                        </a>
-                        <a href="https://agusdwijayanto.github.io/password-generator/" target="_blank" class="flex items-center justify-between p-3 rounded-xl border border-zinc-800 bg-zinc-950 hover:bg-zinc-800/50 transition text-zinc-300 hover:text-white">
-                            <span class="flex items-center gap-3"><i class="fas fa-globe text-lg"></i> Password Generator Demo</span>
-                            <i class="fas fa-external-link-alt text-xs text-zinc-500"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+    <div class="row">
+      <div class="num">05</div>
+      <div>
+        <h3><a href="https://github.com/agusdwijayanto/sales-transaction-data-analysis" target="_blank" rel="noopener">Sales Transaction Data Analysis</a></h3>
+        <p class="desc">Analisis data transaksi penjualan untuk menggali wawasan bisnis.</p>
+        <div class="meta">Analisis Data</div>
+      </div>
+      <div class="row-links">
+        <a href="https://github.com/agusdwijayanto/sales-transaction-data-analysis" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
 
-    <!-- Footer -->
-    <footer class="border-t border-zinc-800/80 py-12 text-center text-xs text-zinc-500 font-mono">
-        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-            <div>&copy; 2026 Agus Dwijayanto. All rights reserved.</div>
-            <div class="flex items-center gap-6">
-                <a href="https://github.com/agusdwijayanto" target="_blank" class="hover:text-zinc-300 transition">GitHub</a>
-                <a href="#projects" class="hover:text-zinc-300 transition">Projects</a>
-            </div>
-        </div>
-    </footer>
+    <div class="row">
+      <div class="num">06</div>
+      <div>
+        <h3><a href="https://github.com/agusdwijayanto/data-preprocessing-practice" target="_blank" rel="noopener">Data Preprocessing Practice</a></h3>
+        <p class="desc">Latihan pengolahan dan pembersihan data menggunakan Python.</p>
+        <div class="meta">Python · Data</div>
+      </div>
+      <div class="row-links">
+        <a href="https://github.com/agusdwijayanto/data-preprocessing-practice" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="keahlian">
+    <div class="sec-head">
+      <div class="label">03 Keahlian</div>
+      <h2>Teknologi dan perangkat yang dipakai.</h2>
+    </div>
+    <div class="skills">
+      <div class="skill">
+        <h3>Web Development</h3>
+        <ul>
+          <li>JavaScript (React, Vite)</li>
+          <li>Tailwind CSS</li>
+          <li>PHP (Laravel)</li>
+          <li>MySQL, HTML/CSS</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h3>Mobile Development</h3>
+        <ul>
+          <li>Flutter (Dart)</li>
+          <li>Supabase</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h3>IT dan Jaringan</h3>
+        <ul>
+          <li>TCP/IP dan Subnetting</li>
+          <li>Cisco Packet Tracer</li>
+          <li>Hardware dan Troubleshooting</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h3>Data dan Analisis</h3>
+        <ul>
+          <li>Python (Pandas, NumPy)</li>
+          <li>SQL, Tableau</li>
+          <li>Orange Data Mining</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="fokus">
+    <div class="sec-head">
+      <div class="label">04 Fokus Saat Ini</div>
+    </div>
+    <p class="statement">Memperdalam web development secara terstruktur, dari HTML, CSS, JavaScript, hingga framework modern, lewat <em>proyek nyata</em> yang diuji dan diimplementasikan secara langsung.</p>
+  </section>
+
+  <section id="kontak">
+    <div class="sec-head">
+      <div class="label">05 Mari Terhubung</div>
+      <h2>Lihat karyanya, atau mulai dari demo.</h2>
+    </div>
+    <a class="contact-row" href="https://github.com/agusdwijayanto" target="_blank" rel="noopener">
+      <span class="name">GitHub</span>
+      <span class="where">@agusdwijayanto</span>
+    </a>
+    <a class="contact-row" href="https://agusdwijayanto.github.io/password-generator/" target="_blank" rel="noopener">
+      <span class="name">Password Generator</span>
+      <span class="where">Live Demo</span>
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="tahun">2026</span> Agus Dwijayanto</div>
+    <div>
+      <a href="https://github.com/agusdwijayanto" target="_blank" rel="noopener">GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="#proyek">Proyek</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
 </body>
 </html>
