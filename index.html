@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Agus Dwijayanto — Portfolio</title>
-<meta name="description" content="Portofolio Agus Dwijayanto, mahasiswa Sistem Informasi Universitas Pamulang. Membangun website dan aplikasi web fungsional yang dipakai beneran.">
+<meta name="description" content="Portofolio Agus Dwijayanto, mahasiswa Sistem Informasi Universitas Pamulang. Menganalisis kebutuhan bisnis, merancang sistem, dan membangun solusinya sampai teruji.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -16,10 +16,10 @@
   <div class="wrap bar">
     <a class="brand" href="#">Agus Dwijayanto<span>.</span></a>
     <nav>
+      <a href="#kasus">Case Studies</a>
       <a href="#proyek">Projects</a>
-      <a href="#lainnya">More</a>
       <a href="#keahlian">Skills</a>
-      <a href="#fokus">Focus</a>
+      <a href="#proses">Process</a>
       <a href="#kontak">Contact</a>
     </nav>
   </div>
@@ -28,24 +28,68 @@
 <main class="wrap">
 
   <div class="hero">
-    <div class="label">Information Systems Student · Web Developer</div>
-    <h1>Building websites and web apps that people <em>actually use.</em></h1>
-    <p>Mahasiswa Sistem Informasi di Universitas Pamulang dengan latar belakang SMK Teknik Komputer dan Jaringan (TKJ). Fokus pada pengembangan web berkualitas dan teruji.</p>
+    <div class="label">Information Systems Student · System Analyst</div>
+    <h1>Analyzing business problems, designing systems that <em>solve them.</em></h1>
+    <p>Mahasiswa Sistem Informasi di Universitas Pamulang dengan latar belakang SMK Teknik Komputer dan Jaringan (TKJ). Menganalisis kebutuhan, merancang sistem, dan membangun solusinya sampai teruji.</p>
     <div class="hero-links">
-      <a class="btn btn-solid" href="#proyek">View Projects</a>
+      <a class="btn btn-solid" href="#kasus">View Case Studies</a>
       <a class="btn btn-line" href="cv.pdf" download>Download CV</a>
       <a class="btn btn-line" href="https://github.com/agusdwijayanto" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 
-  <section id="proyek">
+  <section id="kasus">
     <div class="sec-head">
-      <div class="label">01 Featured Projects</div>
-      <h2>Two main projects, built and tested for real.</h2>
+      <div class="label">01 Case Studies</div>
+      <h2>Problems analyzed, systems delivered.</h2>
     </div>
 
     <div class="row">
       <div class="num">01</div>
+      <div>
+        <h3><a href="https://github.com/agusdwijayanto/mycoffee" target="_blank" rel="noopener">MyCoffee — POS System for a Coffee Shop</a></h3>
+        <p class="desc">Masalah: kedai kopi butuh company profile, menu live, dan kasir dalam satu sistem. Solusi: aplikasi Laravel dengan login admin dan kasir, manajemen pesanan per item, laporan penjualan, dan manual book. Hasil: lolos 52 tes otomatis.</p>
+        <div class="meta">Laravel · MySQL · 52 Automated Tests</div>
+      </div>
+      <div class="row-links">
+        <a href="https://github.com/agusdwijayanto/mycoffee" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="num">02</div>
+      <div>
+        <h3><a href="https://www.instagram.com/p/DgkEb64R96a/" target="_blank" rel="noopener">Sofia Carpet — UMKM Digital Mentoring</a></h3>
+        <p class="desc">Proyek kelompok pendampingan UMKM karpet di Ciputat. Masalah: promosi digital belum tertata, pemilik bisa merekam tapi belum bisa mengedit. Solusi: rebranding dan tiga konten video. Hasil: diserahkan 5 Desember 2026, pemilik senang dan bisa merekam sendiri.</p>
+        <div class="meta">Branding · Content · UMKM</div>
+      </div>
+      <div class="row-links">
+        <a href="https://www.instagram.com/p/DgkEb64R96a/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="num">03</div>
+      <div>
+        <h3>Personal AI Automation System</h3>
+        <p class="desc">Masalah: riset dan kerjaan berulang makan waktu. Solusi: agent AI pribadi di laptop Ubuntu, terhubung Telegram, dengan skill, memori, gerbang persetujuan, dan verifikasi hasil. Hasil: dipakai harian untuk riset, tugas, dan otomasi.</p>
+        <div class="meta">AI Agent · Automation · Ubuntu</div>
+      </div>
+      <div class="row-links">
+        <span>Private System</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyek">
+    <div class="sec-head">
+      <div class="label">02 Projects</div>
+      <h2>Supporting technical work.</h2>
+      <p>Aplikasi web dan mobile, analisis data, video pembelajaran, dan tulisan terbit.</p>
+    </div>
+
+    <div class="row">
+      <div class="num">04</div>
       <div>
         <h3><a href="https://agusdwijayanto.github.io/password-generator/" target="_blank" rel="noopener">Password Generator</a></h3>
         <p class="desc">Pembuat kata sandi, frasa sandi, dan nama pengguna email plus. Dibangun dengan pendekatan mobile-first, 100% di browser tanpa server.</p>
@@ -58,27 +102,7 @@
     </div>
 
     <div class="row">
-      <div class="num">02</div>
-      <div>
-        <h3><a href="https://github.com/agusdwijayanto/mycoffee" target="_blank" rel="noopener">MyCoffee</a></h3>
-        <p class="desc">Website company profile kedai kopi, menu live, dan POS kasir berbasis Laravel. Dilengkapi login admin dan kasir, manajemen pesanan per item, laporan penjualan, manual book, serta lolos 52 tes otomatis.</p>
-        <div class="meta">Laravel · MySQL · 52 Automated Tests</div>
-      </div>
-      <div class="row-links">
-        <a href="https://github.com/agusdwijayanto/mycoffee" target="_blank" rel="noopener">Repository</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="lainnya">
-    <div class="sec-head">
-      <div class="label">02 More Projects</div>
-      <h2>Mobile and data explorations.</h2>
-      <p>Aplikasi mobile, praktikum pemrograman, dan analisis data.</p>
-    </div>
-
-    <div class="row">
-      <div class="num">03</div>
+      <div class="num">05</div>
       <div>
         <h3><a href="https://github.com/agusdwijayanto/agus_apps" target="_blank" rel="noopener">agus_apps</a></h3>
         <p class="desc">Aplikasi Flutter multi-fitur untuk tugas UTS Mobile Programming.</p>
@@ -90,7 +114,7 @@
     </div>
 
     <div class="row">
-      <div class="num">04</div>
+      <div class="num">06</div>
       <div>
         <h3><a href="https://github.com/agusdwijayanto/platikum_mp" target="_blank" rel="noopener">Praktikum Mobile Programming</a></h3>
         <p class="desc">Aplikasi Flutter dengan autentikasi login dan database Supabase, data terpisah per akun.</p>
@@ -102,7 +126,7 @@
     </div>
 
     <div class="row">
-      <div class="num">05</div>
+      <div class="num">07</div>
       <div>
         <h3><a href="https://github.com/agusdwijayanto/sales-transaction-data-analysis" target="_blank" rel="noopener">Sales Transaction Data Analysis</a></h3>
         <p class="desc">Analisis data transaksi penjualan untuk menggali wawasan bisnis.</p>
@@ -114,7 +138,7 @@
     </div>
 
     <div class="row">
-      <div class="num">06</div>
+      <div class="num">08</div>
       <div>
         <h3><a href="https://github.com/agusdwijayanto/data-preprocessing-practice" target="_blank" rel="noopener">Data Preprocessing Practice</a></h3>
         <p class="desc">Latihan pengolahan dan pembersihan data menggunakan Python.</p>
@@ -124,54 +148,79 @@
         <a href="https://github.com/agusdwijayanto/data-preprocessing-practice" target="_blank" rel="noopener">Repository</a>
       </div>
     </div>
+
+    <div class="row">
+      <div class="num">09</div>
+      <div>
+        <h3><a href="https://youtu.be/Vz5ZHqWDwJI" target="_blank" rel="noopener">Cara Backup dan Restore Data di Windows 11</a></h3>
+        <p class="desc">Video pembelajaran kelompok Pengelolaan Instalasi Komputer, Agus sebagai ketua. Demo File History beneran, file dibackup, dihapus, lalu dikembalikan utuh.</p>
+        <div class="meta">Video · Windows 11 · File History</div>
+      </div>
+      <div class="row-links">
+        <a href="https://youtu.be/Vz5ZHqWDwJI" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="num">10</div>
+      <div>
+        <h3><a href="https://kumparan.com/agusdwijayantooo/korupsi-adalah-pengkhianatan-terhadap-cita-cita-pancasila-26IwerBHTY8" target="_blank" rel="noopener">Korupsi adalah Pengkhianatan terhadap Cita-cita Pancasila</a></h3>
+        <p class="desc">Tulisan opini terbit di Kumparan.</p>
+        <div class="meta">Writing · Kumparan</div>
+      </div>
+      <div class="row-links">
+        <a href="https://kumparan.com/agusdwijayantooo/korupsi-adalah-pengkhianatan-terhadap-cita-cita-pancasila-26IwerBHTY8" target="_blank" rel="noopener">Kumparan</a>
+      </div>
+    </div>
   </section>
 
   <section id="keahlian">
     <div class="sec-head">
       <div class="label">03 Skills</div>
-      <h2>Tools and technologies I work with.</h2>
+      <h2>Analysis first, tools second.</h2>
     </div>
     <div class="skills">
       <div class="skill">
-        <h3>Web Development</h3>
+        <h3>Analysis &amp; Design</h3>
         <ul>
-          <li>JavaScript (React, Vite)</li>
-          <li>Tailwind CSS</li>
-          <li>PHP (Laravel)</li>
-          <li>MySQL, HTML/CSS</li>
+          <li>UML dan kebutuhan sistem</li>
+          <li>Proses bisnis</li>
+          <li>SPK lima metode</li>
         </ul>
       </div>
       <div class="skill">
-        <h3>Mobile Development</h3>
+        <h3>Data</h3>
         <ul>
-          <li>Flutter (Dart)</li>
-          <li>Supabase</li>
+          <li>SQL, Excel, Tableau</li>
+          <li>Python (Pandas, NumPy)</li>
+          <li>Orange Data Mining</li>
         </ul>
       </div>
       <div class="skill">
-        <h3>IT &amp; Networking</h3>
+        <h3>Technical</h3>
         <ul>
-          <li>TCP/IP dan Subnetting</li>
-          <li>Cisco Packet Tracer</li>
+          <li>JavaScript (React, Vite), PHP (Laravel)</li>
+          <li>MySQL, Flutter</li>
+          <li>TCP/IP dan Subnetting, Cisco Packet Tracer</li>
           <li>Hardware dan Troubleshooting</li>
         </ul>
       </div>
       <div class="skill">
-        <h3>Data &amp; Analysis</h3>
+        <h3>Automation</h3>
         <ul>
-          <li>Python (Pandas, NumPy)</li>
-          <li>SQL, Tableau</li>
-          <li>Orange Data Mining</li>
+          <li>AI agent dan workflow</li>
+          <li>Integrasi API</li>
+          <li>Verifikasi hasil</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section id="fokus">
+  <section id="proses">
     <div class="sec-head">
-      <div class="label">04 Current Focus</div>
+      <div class="label">04 How I Work</div>
     </div>
-    <p class="statement">Memperdalam web development secara terstruktur, dari HTML, CSS, JavaScript, hingga framework modern, lewat <em>proyek nyata</em> yang diuji dan diimplementasikan secara langsung.</p>
+    <p class="statement">Observasi kebutuhan di lapangan, analisis masalah dan proses, rancang sistemnya, bangun solusinya, lalu <em>uji sebelum diserahkan.</em></p>
   </section>
 
   <section id="kontak">
@@ -197,7 +246,7 @@
     <div>
       <a href="https://github.com/agusdwijayanto" target="_blank" rel="noopener">GitHub</a>
       &nbsp;·&nbsp;
-      <a href="#proyek">Projects</a>
+      <a href="#kasus">Case Studies</a>
     </div>
   </div>
 </footer>
